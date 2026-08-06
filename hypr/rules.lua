@@ -123,3 +123,13 @@ hl.window_rule({
     center = true,
     size = {1500, 900}
 })
+
+hl.window_rule({
+    match = {
+        class = "md.Obsidian",
+        title = "Settings - Obsidian Notes - Obsidian 1.13.4|Community plugins - Obsidian Notes - Obsidian 1.13.4",
+    },
+    float = true,
+    center = true,
+    size = {1200, 900}
+})

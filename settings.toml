@@ -54,7 +54,7 @@ enabled = true
 refresh_minutes = 60
 
     [calendar.account.personal_google]
-    color = "on_primary"
+    color = "primary"
     name = "Chirayu"
     type = "google"
 
@@ -156,12 +156,17 @@ background_opacity = 0.84999998100101948
 [osd]
 background_opacity = 0.84999998100101948
 
+[plugin_settings."nightwatch75/todo"]
+panel_placement = "floating"
+
 [plugin_settings."noctalia/notes"]
 panel_open_near_click = true
-panel_placement = "attached"
+panel_position = "auto"
 
 [plugin_settings."noctalia/wallhaven"]
 api_key = ""
+browser_open_near_click = true
+browser_placement = "floating"
 download_dir = "~/Pictures/Wallpapers"
 
 [plugins]
@@ -201,11 +206,11 @@ screen_time_enabled = true
 [theme]
 mode = "dark"
 source = "wallpaper"
-wallpaper_scheme = "m3-content"
+wallpaper_scheme = "soft"
 
     [theme.templates]
     builtin_ids = [ "btop", "foot", "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "niri", "qt" ]
-    community_ids = [ "pywalfox", "zen-browser", "discord", "neovim", "obsidian", "vscode", "zed", "steam", "obs", "papirus-icons" ]
+    community_ids = [ "pywalfox", "zen-browser", "discord", "neovim", "vscode", "zed", "steam", "obs", "papirus-icons" ]
 
 [wallpaper.default]
 path = "/home/chirayu/Pictures/Wallpapers/wallhaven-zp9y6y.png"

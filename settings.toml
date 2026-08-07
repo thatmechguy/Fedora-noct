@@ -7,11 +7,11 @@ enabled = true
 order = [ "Top" ]
 
     [bar.Top]
-    background_opacity = 0.84999998100101948
+    background_opacity = 0.39999999105930328
     border = "primary"
     border_width = 1.5
     capsule_radius = 12
-    center = [ "notifications", "todo", "media", "power_profile", "clock", "date", "wallhaven", "caffeine" ]
+    center = [ "notifications", "todo", "media", "power_profile", "group:g3", "wallhaven", "caffeine" ]
     end = [
         "network",
         "group:g2",
@@ -34,6 +34,8 @@ order = [ "Top" ]
     thickness = 30
 
         [[bar.Top.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
         enabled = true
         fill = "surface_variant"
         id = "g1"
@@ -42,12 +44,25 @@ order = [ "Top" ]
         padding = 6.0
 
         [[bar.Top.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
         enabled = true
         fill = "surface_variant"
         id = "g2"
         members = [ "network_rx", "network_tx" ]
         opacity = 1.0
         padding = 6.0
+
+        [[bar.Top.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        enabled = true
+        fill = "surface_variant"
+        id = "g3"
+        members = [ "clock", "date" ]
+        opacity = 1.0
+        padding = 6.0
+        radius = 12.0
 
 [calendar]
 enabled = true
@@ -82,8 +97,9 @@ width = 800
     type = "dark_mode"
 
 [dock]
-background_opacity = 0.84999998100101948
+background_opacity = 0.79999998211860657
 icon_size = 39
+inactive_opacity = 0.79999998211860657
 launcher_icon = "layout-grid"
 launcher_position = "start"
 pinned = [ "zen", "files", "kitty", "dev.zed.Zed", "codium", "org.blender.Blender", "org.freecad.FreeCAD", "vesktop", "steam" ]
@@ -151,10 +167,10 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
         show_session_buttons = true
 
 [notification]
-background_opacity = 0.84999998100101948
+background_opacity = 0.79999998211860657
 
 [osd]
-background_opacity = 0.84999998100101948
+background_opacity = 0.79999998211860657
 
 [plugin_settings."nightwatch75/todo"]
 panel_placement = "floating"

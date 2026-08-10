@@ -15,14 +15,15 @@ sudo copr enable lioheartp/Hyprland
 # Installing packages
 echo "Installing Packages...."
 
-sudo dnf install nautilus kitty gnome-text-editor flatpak neovim vscodium noctalia-git noctalia-greeter libreoffice protontricks nwg-look papirus-icon-theme bibata-cursor-theme protonplus akmod-nvidia xorg-x11-drv-nvidia-cuda steam btop fastfetch chromium gnome-disk-utility vesktop goverlay vlc loupe papers
+sudo dnf install @hardware-support @multimedia NetworkManager-wifi
+
+sudo dnf install nautilus google-noto-color-emoji-fonts google-noto-emoji-fonts google-noto-fonts-all kitty firefox gnome-text-editor flatpak neovim vscodium noctalia-git noctalia-greeter libreoffice protontricks nwg-look papirus-icon-theme bibata-cursor-theme protonplus akmod-nvidia xorg-x11-drv-nvidia-cuda steam btop fastfetch chromium gnome-disk-utility vesktop goverlay vlc loupe papers
 
 flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
 
 flatpak install flathub io.github.kolunmi.Bazaar
 flatpak install flathub org.blender.Blender
-flatpak install flathub io.gitlab.librewolf-community
-flatpak install flathub app.zen_browser.zen
+flatpak install flathub org.freecad.FreeCAD
 
 echo "Removing old configuration..."
 

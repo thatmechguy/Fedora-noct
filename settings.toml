@@ -7,10 +7,9 @@ enabled = true
 order = [ "Top" ]
 
     [bar.Top]
-    background_opacity = 0.39999999105930328
+    background_opacity = 0.4999999888241291
     border = "primary"
-    border_width = 1.5
-    capsule_radius = 12
+    border_width = 1.0
     center = [ "notifications", "todo", "media", "power_profile", "group:g3", "wallhaven", "caffeine" ]
     end = [
         "network",
@@ -219,6 +218,9 @@ screen_time_enabled = true
     [shell.screenshot]
     directory = "~/Pictures/Screenshots"
 
+    [shell.shadow]
+    direction = "center"
+
 [theme]
 mode = "dark"
 source = "wallpaper"
@@ -229,13 +231,13 @@ wallpaper_scheme = "soft"
     community_ids = [ "pywalfox", "zen-browser", "discord", "neovim", "vscode", "zed", "steam", "obs", "papirus-icons" ]
 
 [wallpaper.default]
-path = "/home/chirayu/Pictures/Wallpapers/wallhaven-zp9y6y.png"
+path = "/home/chirayu/Pictures/Wallpapers/wallhaven-5ymy71.png"
 
 [wallpaper.last]
-path = "/home/chirayu/Pictures/Wallpapers/wallhaven-zp9y6y.png"
+path = "/home/chirayu/Pictures/Wallpapers/wallhaven-5ymy71.png"
 
 [wallpaper.monitors.eDP-1]
-path = "/home/chirayu/Pictures/Wallpapers/wallhaven-zp9y6y.png"
+path = "/home/chirayu/Pictures/Wallpapers/wallhaven-5ymy71.png"
 
 [widget.cpu]
 display = "text"

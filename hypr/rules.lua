@@ -61,7 +61,7 @@ hl.window_rule({
 
 hl.window_rule({
 	match = {
-		class = ".*vlc.*|.*blender.*|.*steam_app_.*|.*virt-manager.*|.*qemu.*|affinity|.*krita.*|.*Boxes.*",
+		class = ".*vlc.*|.*blender.*|.*steam_app_.*|.*virt-manager.*|.*qemu.*|affinity|.*krita.*|.*Boxes.*|.*firefox.*",
 	},
 	opaque = true,
 	no_blur = true,
@@ -81,7 +81,7 @@ hl.layer_rule({
 	match = {
 		namespace = "noctalia-background-.*|^noctalia-.*",
 	},
-	ignore_alpha = 0.5,
+	ignore_alpha = 0.1,
 	blur = true,
 	blur_popups = true,
 })

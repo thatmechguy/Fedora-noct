@@ -132,7 +132,7 @@ behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
     timeout = 600.0
 
 [location]
-address = "nashik, india"
+address = "dadar east, india"
 
 [lockscreen_widgets]
 schema_version = 2
@@ -231,13 +231,13 @@ wallpaper_scheme = "soft"
     community_ids = [ "pywalfox", "zen-browser", "discord", "neovim", "vscode", "zed", "steam", "obs", "papirus-icons" ]
 
 [wallpaper.default]
-path = "/home/chirayu/Pictures/Wallpapers/wallhaven-5ymy71.png"
+path = "/home/chirayu/Pictures/Wallpapers/wallhaven-qrojkr.jpg"
 
 [wallpaper.last]
-path = "/home/chirayu/Pictures/Wallpapers/wallhaven-5ymy71.png"
+path = "/home/chirayu/Pictures/Wallpapers/wallhaven-qrojkr.jpg"
 
 [wallpaper.monitors.eDP-1]
-path = "/home/chirayu/Pictures/Wallpapers/wallhaven-5ymy71.png"
+path = "/home/chirayu/Pictures/Wallpapers/wallhaven-qrojkr.jpg"
 
 [widget.cpu]
 display = "text"
